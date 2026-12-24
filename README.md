@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://drmilladmikhail.com/assets/millad-mikhail-photo.jpg" alt="دكتور ميلاد ميخائيل | Dr. Millad Mikhail, PhD" width="160" height="160" />
+</p>
+
 # Dr. Millad Mikhail, PhD | دكتور ميلاد ميخائيل (د. ميلاد ميخائيل)
 
 **Mental Health Educator & Author** · **استشاري العلاج النفسي والأسري**
